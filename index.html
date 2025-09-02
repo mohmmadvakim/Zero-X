@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZONE-X TOURNAMENT</title>
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 30px 20px;
+      font-size: 22px;
+      line-height: 1.6;
+      background: rgba(0, 0, 0, 0.6);
+      text-shadow: 0 0 8px rgba(0, 255, 136, 0.3);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    header p {
+      margin: 12px 0;
+    }
+    header .highlight {
+      color: #00ff99;
+      font-weight: bold;
+      font-size: 26px;
+      text-shadow: 0 0 12px rgba(0, 255, 136, 0.3);
+    }
+
+    .hero {
+      padding: 60px 20px;
+      animation: fadeInUp 1.8s ease-in-out;
+    }
+    .hero img {
+      width: 250px;
+      border-radius: 20px;
+      box-shadow: 0 0 8px rgba(0, 255, 100, 0.3);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .hero h1 {
+      margin: 25px 0;
+      font-size: 46px;
+      color: #00ff99;
+      text-shadow: 0 0 12px rgba(0, 255, 136, 0.3);
+    }
+
+    /* Download Button */
+    .download-btn {
+      display: inline-block;
+      padding: 20px 55px;
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+      background: #00cc44;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+      transition: 0.3s;
+      text-shadow: 0 0 8px rgba(0, 255, 136, 0.3); /* 30% glow */
+    }
+    .download-btn:hover {
+      background: #00ff66;
+      transform: scale(1.08);
+      box-shadow: 0 0 18px rgba(0, 255, 136, 0.4);
+    }
+
+    .about {
+      padding: 60px 20px;
+      background: rgba(255, 255, 255, 0.05);
+      animation: fadeInUp 2s ease-in-out;
+    }
+    .about h2 {
+      font-size: 32px;
+      color: #00ff99;
+    }
+    .about p {
+      font-size: 20px;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 20px auto;
+    }
+
+    .features {
+      padding: 60px 20px;
+      animation: fadeInUp 2.2s ease-in-out;
+    }
+    .features h2 {
+      font-size: 32px;
+      color: #00ff99;
+      margin-bottom: 30px;
+    }
+    .feature-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .feature {
+      flex: 1 1 250px;
+      padding: 25px;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 15px;
+      font-size: 18px;
+      transition: transform 0.3s;
+      border: 1px solid rgba(0, 255, 136, 0.2);
+      text-shadow: 0 0 8px rgba(0, 255, 136, 0.3);
+    }
+    .feature:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 12px rgba(0, 255, 136, 0.4);
+    }
+
+    footer {
+      padding: 20px;
+      font-size: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      color: #00ff99;
+      text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 35px;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      background: #00cc44;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+      text-shadow: 0 0 8px rgba(0, 255, 136, 0.3); /* green glow */
+    }
+    .contact-btn:hover {
+      background: #00ff66;
+      transform: scale(1.05);
+      box-shadow: 0 0 12px rgba(0, 255, 136, 0.4);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <p><span class="highlight">💝 Welcome to office web site of ZONE-X TOURNAMENT APP</span></p>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img src="https://ik.imagekit.io/4nnoncbxp/file_000000008f2461f9acc4ccfc7a31a257.png?updatedAt=1756747397538" alt="App Logo">
+    <h1>ZONE-X TOURNAMENT</h1>
+    <a href="YOUR_DOWNLOAD_LINK_HERE" class="download-btn">Download App Now</a>
+  </div>
+
+  <!-- About Section -->
+  <div class="about">
+    <h2>About Our App</h2>
+    <p>
+      ZONE-X TOURNAMENT is designed for BGMI lovers who want to join, play, and enjoy tournaments in a professional way.  
+      Fast registration, smooth gameplay tracking, and instant updates – all in one app.
+    </p>
+  </div>
+
+  <!-- Features Section -->
+  <div class="features">
+    <h2>Features</h2>
+    <div class="feature-list">
+      <div class="feature">⚡ Easy Tournament Registration</div>
+      <div class="feature">🎮 Smooth Gameplay Tracking</div>
+      <div class="feature">💰 Wallet & Referral System</div>
+      <div class="feature">🏆 Instant Result Updates</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    Made with MEWAT 💝 <br>
+    <a href="mailto:vsmkhan1402@gmail.com" class="contact-btn">📧 Contact Us</a>
+  </footer>
+
+</body>
+</html>
